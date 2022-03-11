@@ -29,7 +29,7 @@ Welcome to the wp110b wiki!
 
 [連結](http://example.com)
 
-![圖]( Markdown-mark.png"Markdown")
+![圖]( http://pngimg.com/uploads/wikipedia/wikipedia_PNG37.png"Markdown")
 
 > Markdown使用電郵用字元「>」來引用。
 
