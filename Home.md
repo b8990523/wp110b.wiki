@@ -28,7 +28,7 @@ Welcome to the wp110b wiki!
   3. 二十一
 
 [連結](http://example.com)
-<img src="http://pngimg.com/uploads/wikipedia/wikipedia_PNG37.png" width="50%" height="50%"/>
+<img src="http://pngimg.com/uploads/wikipedia/wikipedia_PNG37.png" width="25%" height="25%"/>
 
 > Markdown使用電郵用字元「>」來引用。
 
